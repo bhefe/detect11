@@ -1,0 +1,6 @@
+# Minimal requirements for training with the Ultralytics package
+ultralytics
+torch
+opencv-python
+# Optional utilities
+tqdm

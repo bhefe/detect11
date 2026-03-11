@@ -1,0 +1,13 @@
+train: ./train/images
+val: ./valid/images
+test: ./test/images
+
+nc: 6
+names: ['bus', 'car', 'jeep', 'plate no-', 'truck', 'motorcycle']
+
+roboflow:
+  workspace: vehicles-weight
+  project: vehicles-detection-9h5i1
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/vehicles-weight/vehicles-detection-9h5i1/dataset/5
